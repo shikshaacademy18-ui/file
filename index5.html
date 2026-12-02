@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Soil Moisture and DHT11 sensor project">
+  <title>Soil Moisture Project</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #183329;
+      background: linear-gradient(135deg, #eef8ef, #f7fbf5);
+    }
+    header {
+      padding: 30px 18px 24px;
+      text-align: center;
+      background: #1f6848;
+      color: white;
+    }
+    header h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+    header p { margin: 0; opacity: .92; }
+    main { width: min(1050px, 94%); margin: 28px auto; }
+    .intro {
+      background: white;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 5px 20px rgba(25, 70, 45, .08);
+      margin-bottom: 18px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    a.button {
+      display: inline-block;
+      padding: 11px 17px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      background: #1f6848;
+      color: white;
+    }
+    a.button.secondary { background: #e4f1e8; color: #1f6848; }
+    .viewer {
+      background: white;
+      padding: 12px;
+      border-radius: 14px;
+      box-shadow: 0 5px 20px rgba(25, 70, 45, .08);
+    }
+    iframe { display: block; width: 100%; height: 78vh; min-height: 520px; border: 0; border-radius: 8px; }
+    footer { text-align: center; padding: 20px; color: #587064; font-size: .9rem; }
+    @media (max-width: 600px) {
+      main { width: 96%; margin: 16px auto; }
+      .intro { padding: 16px; }
+      iframe { height: 70vh; min-height: 430px; }
+      .actions a { flex: 1 1 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Soil Moisture Project</h1>
+    <p>Soil Moisture Sensor • Arduino Project • DHT11 Temperature and Humidity Sensor</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Project Document</h2>
+      <p>Read the complete project document below. You can also open it in a new tab or download a copy.</p>
+      <div class="actions">
+        <a class="button" href="Soil%20Moisture%20kaushal%20vikas%20project.pdf" target="_blank" rel="noopener">Open PDF in New Tab</a>
+        <a class="button secondary" href="Soil%20Moisture%20kaushal%20vikas%20project.pdf" download>Download PDF</a>
+      </div>
+    </section>
+
+    <section class="viewer" aria-label="PDF viewer">
+      <iframe
+        src="Soil%20Moisture%20kaushal%20vikas%20project.pdf"
+        title="Soil Moisture Project PDF">
+        Your browser cannot display this PDF.
+        <a href="Soil%20Moisture%20kaushal%20vikas%20project.pdf">Open the PDF</a>.
+      </iframe>
+    </section>
+  </main>
+
+  <footer>Soil Moisture Project</footer>
+</body>
+</html>
